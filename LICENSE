@@ -1,0 +1,21 @@
+Slippy
+Copyright (c) 2026 Thatboisaywhat. All rights reserved.
+
+You may download, install and use Slippy for free on your own computers, and
+share the link to its official download page.
+
+You may not, without written permission:
+- sell Slippy, or offer it as your own
+- put changed versions of it online, or offer its files for download elsewhere
+- copy its code into other software
+- take it apart to learn its source code, except where the law allows that anyway
+
+Slippy is an AI program and can make mistakes. It is provided "as is", without
+warranty of any kind. As far as the law allows, its maker is not liable for any
+damage that comes from using it.
+
+Slippy uses software made by others, under their own licenses. Those licenses
+stay in force for those parts. Electron and Chromium: see LICENSE.electron.txt
+and LICENSES.chromium.html in the program folder. The voice, which is only
+downloaded when you switch it on: sherpa-onnx (Apache 2.0), eSpeak NG (GPL 3.0),
+Piper voice LibriTTS-R (CC BY 4.0).
