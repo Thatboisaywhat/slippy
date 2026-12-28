@@ -10,7 +10,7 @@ This is the demo that comes with Slippy. The town is make-believe, the pointer a
 
 [**Download for Windows**](https://github.com/Thatboisaywhat/slippy/releases/latest/download/SlippySetup.exe) (Windows 11, about 97 MB in total)
 
-> **This is a beta.** It is young and made by one person. Expect a few rough edges, and please [report them](https://github.com/Thatboisaywhat/slippy/issues).
+> **This is a beta.** Expect a few rough edges, and please [report them](https://github.com/Thatboisaywhat/slippy/issues).
 
 ## What you can say
 
