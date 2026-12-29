@@ -21,12 +21,16 @@ This is the demo that comes with Slippy. The town is make-believe, the pointer a
 - "Draw me a whale. With a hat."
 - "Blur my address on the screen."
 - "What does this chart mean?"
+- "Open the Bluetooth settings."
+
+Don't want to hold a key? Switch on **Say "Hey Slippy"** in the settings, under Voice.
 
 Slippy has its own pointer. If a job needs your real mouse, it asks first.
 
 ## You stay in charge
 
 - Buying, sending, deleting and passwords always need your yes, every time.
+- Slippy can run terminal commands. A short list of harmless ones just runs. For all others you see the exact command first and have to say yes, and a list of dangerous ones is always refused.
 - One click on **Stop**, or just saying "stop", ends whatever it is doing.
 - You can turn off clicking and typing. Then it only looks, explains and draws.
 - You can hide apps from it by name.
@@ -72,13 +76,15 @@ There is a version for ARM PCs too. Nobody has tried it on a real one yet.
 - While Slippy listens, your voice and pictures of your screen go to the AI service you picked. On Google's free plan, Google may use them to improve its products.
 - Slippy has no server of its own and no tracking. There is no account. To find updates it asks GitHub for a small file, and nothing about you is in that request.
 - The voice runs on your own PC. The first time you switch it on, it is downloaded once from GitHub and npm, about 33 MB.
+- "Hey Slippy" is off at first. Switched on, your microphone stays on and a small program on your own PC waits for those words. Nothing is saved, and nothing is sent before it hears them. It can wake up by mistake now and then. The first time, it downloads about 27 MB from GitHub and npm.
+- What a command prints goes to your AI service too, so it can tell you what came out.
 - Your keys are locked by Windows and stay on your PC.
 - Nobody sees Slippy in your recordings and screen shares, unless you turn on **Show Slippy in recordings**. Turn it on if you want to film it.
 - Settings and memory are in the `.slippy` folder of your user folder. You can read and delete what it remembers in the settings.
 
 ## Good to know in the beta
 
-- Say what went wrong in an [issue](https://github.com/Thatboisaywhat/slippy/issues): what you said, what it did, and which app you were in. Please leave private things out of pictures.
+- Say what went wrong with **Report a problem** in the settings, under About, or here in an [issue](https://github.com/Thatboisaywhat/slippy/issues): what you said, what it did, and which app you were in. Please leave private things out of pictures.
 - It is an AI, so it can misread the screen or pick the wrong thing. Keep an eye on it, and don't let it work on something you can't undo.
 - Google's free key has limits. When Slippy says that Google is refusing new connections, wait a few minutes.
 - It was built and tested on Windows 11, mostly in English.
@@ -88,6 +94,6 @@ There is a version for ARM PCs too. Nobody has tried it on a real one yet.
 
 Slippy is free to use, but it is not open source. [The terms](LICENSE) are short.
 
-The voice uses [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0) and [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL 3.0) with a [Piper](https://github.com/rhasspy/piper) voice made from [LibriTTS-R](https://www.openslr.org/141/) (CC BY 4.0). They are not part of the download and only come when you switch the voice on. Slippy runs on [Electron](https://www.electronjs.org) (MIT).
+The voice uses [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0) and [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL 3.0) with a [Piper](https://github.com/rhasspy/piper) voice made from [LibriTTS-R](https://www.openslr.org/141/) (CC BY 4.0). "Hey Slippy" uses sherpa-onnx with a keyword model from the same project (Apache 2.0). None of these are part of the download. They only come when you switch them on. Slippy runs on [Electron](https://www.electronjs.org) (MIT).
 
 Slippy is its own project. It is not made by or connected to OpenAI, Google or Anthropic.
